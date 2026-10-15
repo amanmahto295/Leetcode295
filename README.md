@@ -65,4 +65,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/amanmahto295/Leetcode295/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
+## Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0876-middle-of-the-linked-list](https://github.com/amanmahto295/Leetcode295/tree/main/0876-middle-of-the-linked-list/) | Easy |
+## Two Pointers
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0876-middle-of-the-linked-list](https://github.com/amanmahto295/Leetcode295/tree/main/0876-middle-of-the-linked-list/) | Easy |
 <!---LeetCode Topics End-->
