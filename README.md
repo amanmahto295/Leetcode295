@@ -6,6 +6,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0817-linked-list-components](https://github.com/amanmahto295/Leetcode295/tree/main/0817-linked-list-components/) | Medium |
 | [0912-sort-an-array](https://github.com/amanmahto295/Leetcode295/tree/main/0912-sort-an-array/) | Medium |
 | [2221-find-triangular-sum-of-an-array](https://github.com/amanmahto295/Leetcode295/tree/main/2221-find-triangular-sum-of-an-array/) | Medium |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/amanmahto295/Leetcode295/tree/main/2535-difference-between-element-sum-and-digit-sum-of-an-array/) | Easy |
@@ -71,6 +72,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0019-remove-nth-node-from-end-of-list](https://github.com/amanmahto295/Leetcode295/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
 | [0206-reverse-linked-list](https://github.com/amanmahto295/Leetcode295/tree/main/0206-reverse-linked-list/) | Easy |
 | [0328-odd-even-linked-list](https://github.com/amanmahto295/Leetcode295/tree/main/0328-odd-even-linked-list/) | Medium |
+| [0817-linked-list-components](https://github.com/amanmahto295/Leetcode295/tree/main/0817-linked-list-components/) | Medium |
 | [0876-middle-of-the-linked-list](https://github.com/amanmahto295/Leetcode295/tree/main/0876-middle-of-the-linked-list/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -81,4 +83,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0206-reverse-linked-list](https://github.com/amanmahto295/Leetcode295/tree/main/0206-reverse-linked-list/) | Easy |
+## Hash Table
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0817-linked-list-components](https://github.com/amanmahto295/Leetcode295/tree/main/0817-linked-list-components/) | Medium |
 <!---LeetCode Topics End-->
