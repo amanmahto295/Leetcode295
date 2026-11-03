@@ -89,6 +89,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0328-odd-even-linked-list](https://github.com/amanmahto295/Leetcode295/tree/main/0328-odd-even-linked-list/) | Medium |
 | [0817-linked-list-components](https://github.com/amanmahto295/Leetcode295/tree/main/0817-linked-list-components/) | Medium |
 | [0876-middle-of-the-linked-list](https://github.com/amanmahto295/Leetcode295/tree/main/0876-middle-of-the-linked-list/) | Easy |
+| [1669-merge-in-between-linked-lists](https://github.com/amanmahto295/Leetcode295/tree/main/1669-merge-in-between-linked-lists/) | Medium |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/amanmahto295/Leetcode295/tree/main/1721-swapping-nodes-in-a-linked-list/) | Medium |
 | [2181-merge-nodes-in-between-zeros](https://github.com/amanmahto295/Leetcode295/tree/main/2181-merge-nodes-in-between-zeros/) | Medium |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/amanmahto295/Leetcode295/tree/main/3217-delete-nodes-from-linked-list-present-in-array/) | Medium |
