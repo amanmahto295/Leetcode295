@@ -9,6 +9,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/amanmahto295/Leetcode295/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0817-linked-list-components](https://github.com/amanmahto295/Leetcode295/tree/main/0817-linked-list-components/) | Medium |
 | [0912-sort-an-array](https://github.com/amanmahto295/Leetcode295/tree/main/0912-sort-an-array/) | Medium |
+| [1385-find-the-distance-value-between-two-arrays](https://github.com/amanmahto295/Leetcode295/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [2221-find-triangular-sum-of-an-array](https://github.com/amanmahto295/Leetcode295/tree/main/2221-find-triangular-sum-of-an-array/) | Medium |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/amanmahto295/Leetcode295/tree/main/2535-difference-between-element-sum-and-digit-sum-of-an-array/) | Easy |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/amanmahto295/Leetcode295/tree/main/3217-delete-nodes-from-linked-list-present-in-array/) | Medium |
@@ -25,6 +26,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0148-sort-list](https://github.com/amanmahto295/Leetcode295/tree/main/0148-sort-list/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/amanmahto295/Leetcode295/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0912-sort-an-array](https://github.com/amanmahto295/Leetcode295/tree/main/0912-sort-an-array/) | Medium |
+| [1385-find-the-distance-value-between-two-arrays](https://github.com/amanmahto295/Leetcode295/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [2785-sort-vowels-in-a-string](https://github.com/amanmahto295/Leetcode295/tree/main/2785-sort-vowels-in-a-string/) | Medium |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/amanmahto295/Leetcode295/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
 ## Heap (Priority Queue)
@@ -104,6 +106,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0148-sort-list](https://github.com/amanmahto295/Leetcode295/tree/main/0148-sort-list/) | Medium |
 | [0234-palindrome-linked-list](https://github.com/amanmahto295/Leetcode295/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0876-middle-of-the-linked-list](https://github.com/amanmahto295/Leetcode295/tree/main/0876-middle-of-the-linked-list/) | Easy |
+| [1385-find-the-distance-value-between-two-arrays](https://github.com/amanmahto295/Leetcode295/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/amanmahto295/Leetcode295/tree/main/1721-swapping-nodes-in-a-linked-list/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
@@ -121,4 +124,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0234-palindrome-linked-list](https://github.com/amanmahto295/Leetcode295/tree/main/0234-palindrome-linked-list/) | Easy |
+## Binary Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1385-find-the-distance-value-between-two-arrays](https://github.com/amanmahto295/Leetcode295/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 <!---LeetCode Topics End-->
