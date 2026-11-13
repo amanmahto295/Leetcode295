@@ -6,6 +6,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0039-combination-sum](https://github.com/amanmahto295/Leetcode295/tree/main/0039-combination-sum/) | Medium |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/amanmahto295/Leetcode295/tree/main/0080-remove-duplicates-from-sorted-array-ii/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/amanmahto295/Leetcode295/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0817-linked-list-components](https://github.com/amanmahto295/Leetcode295/tree/main/0817-linked-list-components/) | Medium |
@@ -163,4 +164,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/amanmahto295/Leetcode295/tree/main/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/) | Medium |
 | [2799-count-complete-subarrays-in-an-array](https://github.com/amanmahto295/Leetcode295/tree/main/2799-count-complete-subarrays-in-an-array/) | Medium |
+## Backtracking
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0039-combination-sum](https://github.com/amanmahto295/Leetcode295/tree/main/0039-combination-sum/) | Medium |
 <!---LeetCode Topics End-->
