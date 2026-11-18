@@ -69,6 +69,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0022-generate-parentheses](https://github.com/amanmahto295/Leetcode295/tree/main/0022-generate-parentheses/) | Medium |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/amanmahto295/Leetcode295/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2785-sort-vowels-in-a-string](https://github.com/amanmahto295/Leetcode295/tree/main/2785-sort-vowels-in-a-string/) | Medium |
 ## Math
@@ -179,6 +180,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0022-generate-parentheses](https://github.com/amanmahto295/Leetcode295/tree/main/0022-generate-parentheses/) | Medium |
 | [0039-combination-sum](https://github.com/amanmahto295/Leetcode295/tree/main/0039-combination-sum/) | Medium |
 ## Prefix Sum
 | Problem Name | Difficulty |
@@ -188,5 +190,10 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0022-generate-parentheses](https://github.com/amanmahto295/Leetcode295/tree/main/0022-generate-parentheses/) | Medium |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/amanmahto295/Leetcode295/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
+## Bracket Sequences
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0022-generate-parentheses](https://github.com/amanmahto295/Leetcode295/tree/main/0022-generate-parentheses/) | Medium |
 <!---LeetCode Topics End-->
