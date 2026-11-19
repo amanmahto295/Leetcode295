@@ -7,6 +7,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0039-combination-sum](https://github.com/amanmahto295/Leetcode295/tree/main/0039-combination-sum/) | Medium |
+| [0040-combination-sum-ii](https://github.com/amanmahto295/Leetcode295/tree/main/0040-combination-sum-ii/) | Medium |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/amanmahto295/Leetcode295/tree/main/0080-remove-duplicates-from-sorted-array-ii/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/amanmahto295/Leetcode295/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0817-linked-list-components](https://github.com/amanmahto295/Leetcode295/tree/main/0817-linked-list-components/) | Medium |
@@ -182,6 +183,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0022-generate-parentheses](https://github.com/amanmahto295/Leetcode295/tree/main/0022-generate-parentheses/) | Medium |
 | [0039-combination-sum](https://github.com/amanmahto295/Leetcode295/tree/main/0039-combination-sum/) | Medium |
+| [0040-combination-sum-ii](https://github.com/amanmahto295/Leetcode295/tree/main/0040-combination-sum-ii/) | Medium |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
