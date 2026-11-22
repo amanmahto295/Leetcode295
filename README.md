@@ -73,6 +73,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0022-generate-parentheses](https://github.com/amanmahto295/Leetcode295/tree/main/0022-generate-parentheses/) | Medium |
+| [2124-check-if-all-as-appears-before-all-bs](https://github.com/amanmahto295/Leetcode295/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/amanmahto295/Leetcode295/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2785-sort-vowels-in-a-string](https://github.com/amanmahto295/Leetcode295/tree/main/2785-sort-vowels-in-a-string/) | Medium |
 ## Math
