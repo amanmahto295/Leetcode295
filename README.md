@@ -86,6 +86,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/amanmahto295/Leetcode295/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [2221-find-triangular-sum-of-an-array](https://github.com/amanmahto295/Leetcode295/tree/main/2221-find-triangular-sum-of-an-array/) | Medium |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/amanmahto295/Leetcode295/tree/main/2535-difference-between-element-sum-and-digit-sum-of-an-array/) | Easy |
+| [3658-gcd-of-odd-and-even-sums](https://github.com/amanmahto295/Leetcode295/tree/main/3658-gcd-of-odd-and-even-sums/) | Easy |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/amanmahto295/Leetcode295/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3895-count-digit-appearances](https://github.com/amanmahto295/Leetcode295/tree/main/3895-count-digit-appearances/) | Medium |
 ## Simulation
@@ -102,6 +103,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2221-find-triangular-sum-of-an-array](https://github.com/amanmahto295/Leetcode295/tree/main/2221-find-triangular-sum-of-an-array/) | Medium |
+| [3658-gcd-of-odd-and-even-sums](https://github.com/amanmahto295/Leetcode295/tree/main/3658-gcd-of-odd-and-even-sums/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
