@@ -23,6 +23,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2895-minimum-processing-time](https://github.com/amanmahto295/Leetcode295/tree/main/2895-minimum-processing-time/) | Medium |
 | [2966-divide-array-into-arrays-with-max-difference](https://github.com/amanmahto295/Leetcode295/tree/main/2966-divide-array-into-arrays-with-max-difference/) | Medium |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/amanmahto295/Leetcode295/tree/main/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/) | Easy |
+| [3115-maximum-prime-difference](https://github.com/amanmahto295/Leetcode295/tree/main/3115-maximum-prime-difference/) | Medium |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/amanmahto295/Leetcode295/tree/main/3217-delete-nodes-from-linked-list-present-in-array/) | Medium |
 | [3364-minimum-positive-sum-subarray](https://github.com/amanmahto295/Leetcode295/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/amanmahto295/Leetcode295/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
@@ -86,6 +87,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/amanmahto295/Leetcode295/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [2221-find-triangular-sum-of-an-array](https://github.com/amanmahto295/Leetcode295/tree/main/2221-find-triangular-sum-of-an-array/) | Medium |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/amanmahto295/Leetcode295/tree/main/2535-difference-between-element-sum-and-digit-sum-of-an-array/) | Easy |
+| [3115-maximum-prime-difference](https://github.com/amanmahto295/Leetcode295/tree/main/3115-maximum-prime-difference/) | Medium |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/amanmahto295/Leetcode295/tree/main/3658-gcd-of-odd-and-even-sums/) | Easy |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/amanmahto295/Leetcode295/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3895-count-digit-appearances](https://github.com/amanmahto295/Leetcode295/tree/main/3895-count-digit-appearances/) | Medium |
@@ -103,6 +105,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2221-find-triangular-sum-of-an-array](https://github.com/amanmahto295/Leetcode295/tree/main/2221-find-triangular-sum-of-an-array/) | Medium |
+| [3115-maximum-prime-difference](https://github.com/amanmahto295/Leetcode295/tree/main/3115-maximum-prime-difference/) | Medium |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/amanmahto295/Leetcode295/tree/main/3658-gcd-of-odd-and-even-sums/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
@@ -210,4 +213,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0051-n-queens](https://github.com/amanmahto295/Leetcode295/tree/main/0051-n-queens/) | Hard |
+## Primality Test
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3115-maximum-prime-difference](https://github.com/amanmahto295/Leetcode295/tree/main/3115-maximum-prime-difference/) | Medium |
 <!---LeetCode Topics End-->
