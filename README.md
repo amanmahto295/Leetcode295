@@ -76,6 +76,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0017-letter-combinations-of-a-phone-number](https://github.com/amanmahto295/Leetcode295/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [0022-generate-parentheses](https://github.com/amanmahto295/Leetcode295/tree/main/0022-generate-parentheses/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/amanmahto295/Leetcode295/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/amanmahto295/Leetcode295/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
@@ -175,6 +176,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0017-letter-combinations-of-a-phone-number](https://github.com/amanmahto295/Leetcode295/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [0817-linked-list-components](https://github.com/amanmahto295/Leetcode295/tree/main/0817-linked-list-components/) | Medium |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/amanmahto295/Leetcode295/tree/main/2442-count-number-of-distinct-integers-after-reverse-operations/) | Medium |
 | [2799-count-complete-subarrays-in-an-array](https://github.com/amanmahto295/Leetcode295/tree/main/2799-count-complete-subarrays-in-an-array/) | Medium |
@@ -202,6 +204,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0017-letter-combinations-of-a-phone-number](https://github.com/amanmahto295/Leetcode295/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [0022-generate-parentheses](https://github.com/amanmahto295/Leetcode295/tree/main/0022-generate-parentheses/) | Medium |
 | [0039-combination-sum](https://github.com/amanmahto295/Leetcode295/tree/main/0039-combination-sum/) | Medium |
 | [0040-combination-sum-ii](https://github.com/amanmahto295/Leetcode295/tree/main/0040-combination-sum-ii/) | Medium |
