@@ -10,6 +10,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0040-combination-sum-ii](https://github.com/amanmahto295/Leetcode295/tree/main/0040-combination-sum-ii/) | Medium |
 | [0046-permutations](https://github.com/amanmahto295/Leetcode295/tree/main/0046-permutations/) | Medium |
 | [0051-n-queens](https://github.com/amanmahto295/Leetcode295/tree/main/0051-n-queens/) | Hard |
+| [0054-spiral-matrix](https://github.com/amanmahto295/Leetcode295/tree/main/0054-spiral-matrix/) | Medium |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/amanmahto295/Leetcode295/tree/main/0080-remove-duplicates-from-sorted-array-ii/) | Medium |
 | [0216-combination-sum-iii](https://github.com/amanmahto295/Leetcode295/tree/main/0216-combination-sum-iii/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/amanmahto295/Leetcode295/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
@@ -102,6 +103,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0054-spiral-matrix](https://github.com/amanmahto295/Leetcode295/tree/main/0054-spiral-matrix/) | Medium |
 | [2181-merge-nodes-in-between-zeros](https://github.com/amanmahto295/Leetcode295/tree/main/2181-merge-nodes-in-between-zeros/) | Medium |
 | [2221-find-triangular-sum-of-an-array](https://github.com/amanmahto295/Leetcode295/tree/main/2221-find-triangular-sum-of-an-array/) | Medium |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/amanmahto295/Leetcode295/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
@@ -234,4 +236,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3115-maximum-prime-difference](https://github.com/amanmahto295/Leetcode295/tree/main/3115-maximum-prime-difference/) | Medium |
+## Matrix
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0054-spiral-matrix](https://github.com/amanmahto295/Leetcode295/tree/main/0054-spiral-matrix/) | Medium |
 <!---LeetCode Topics End-->
