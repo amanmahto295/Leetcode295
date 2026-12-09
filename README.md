@@ -11,6 +11,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0046-permutations](https://github.com/amanmahto295/Leetcode295/tree/main/0046-permutations/) | Medium |
 | [0051-n-queens](https://github.com/amanmahto295/Leetcode295/tree/main/0051-n-queens/) | Hard |
 | [0054-spiral-matrix](https://github.com/amanmahto295/Leetcode295/tree/main/0054-spiral-matrix/) | Medium |
+| [0074-search-a-2d-matrix](https://github.com/amanmahto295/Leetcode295/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/amanmahto295/Leetcode295/tree/main/0080-remove-duplicates-from-sorted-array-ii/) | Medium |
 | [0216-combination-sum-iii](https://github.com/amanmahto295/Leetcode295/tree/main/0216-combination-sum-iii/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/amanmahto295/Leetcode295/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
@@ -192,6 +193,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0074-search-a-2d-matrix](https://github.com/amanmahto295/Leetcode295/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/amanmahto295/Leetcode295/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 ## Tournament Sort
 | Problem Name | Difficulty |
@@ -240,4 +242,5 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0054-spiral-matrix](https://github.com/amanmahto295/Leetcode295/tree/main/0054-spiral-matrix/) | Medium |
+| [0074-search-a-2d-matrix](https://github.com/amanmahto295/Leetcode295/tree/main/0074-search-a-2d-matrix/) | Medium |
 <!---LeetCode Topics End-->
