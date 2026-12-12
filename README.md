@@ -20,6 +20,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/amanmahto295/Leetcode295/tree/main/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/amanmahto295/Leetcode295/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/amanmahto295/Leetcode295/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
+| [2125-number-of-laser-beams-in-a-bank](https://github.com/amanmahto295/Leetcode295/tree/main/2125-number-of-laser-beams-in-a-bank/) | Medium |
 | [2221-find-triangular-sum-of-an-array](https://github.com/amanmahto295/Leetcode295/tree/main/2221-find-triangular-sum-of-an-array/) | Medium |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/amanmahto295/Leetcode295/tree/main/2442-count-number-of-distinct-integers-after-reverse-operations/) | Medium |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/amanmahto295/Leetcode295/tree/main/2535-difference-between-element-sum-and-digit-sum-of-an-array/) | Easy |
@@ -83,6 +84,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0017-letter-combinations-of-a-phone-number](https://github.com/amanmahto295/Leetcode295/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [0022-generate-parentheses](https://github.com/amanmahto295/Leetcode295/tree/main/0022-generate-parentheses/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/amanmahto295/Leetcode295/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
+| [2125-number-of-laser-beams-in-a-bank](https://github.com/amanmahto295/Leetcode295/tree/main/2125-number-of-laser-beams-in-a-bank/) | Medium |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/amanmahto295/Leetcode295/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2785-sort-vowels-in-a-string](https://github.com/amanmahto295/Leetcode295/tree/main/2785-sort-vowels-in-a-string/) | Medium |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/amanmahto295/Leetcode295/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
@@ -95,6 +97,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0172-factorial-trailing-zeroes](https://github.com/amanmahto295/Leetcode295/tree/main/0172-factorial-trailing-zeroes/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/amanmahto295/Leetcode295/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/amanmahto295/Leetcode295/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
+| [2125-number-of-laser-beams-in-a-bank](https://github.com/amanmahto295/Leetcode295/tree/main/2125-number-of-laser-beams-in-a-bank/) | Medium |
 | [2221-find-triangular-sum-of-an-array](https://github.com/amanmahto295/Leetcode295/tree/main/2221-find-triangular-sum-of-an-array/) | Medium |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/amanmahto295/Leetcode295/tree/main/2442-count-number-of-distinct-integers-after-reverse-operations/) | Medium |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/amanmahto295/Leetcode295/tree/main/2535-difference-between-element-sum-and-digit-sum-of-an-array/) | Easy |
@@ -247,4 +250,5 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0054-spiral-matrix](https://github.com/amanmahto295/Leetcode295/tree/main/0054-spiral-matrix/) | Medium |
 | [0074-search-a-2d-matrix](https://github.com/amanmahto295/Leetcode295/tree/main/0074-search-a-2d-matrix/) | Medium |
+| [2125-number-of-laser-beams-in-a-bank](https://github.com/amanmahto295/Leetcode295/tree/main/2125-number-of-laser-beams-in-a-bank/) | Medium |
 <!---LeetCode Topics End-->
