@@ -21,6 +21,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/amanmahto295/Leetcode295/tree/main/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/amanmahto295/Leetcode295/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/amanmahto295/Leetcode295/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
+| [1605-find-valid-matrix-given-row-and-column-sums](https://github.com/amanmahto295/Leetcode295/tree/main/1605-find-valid-matrix-given-row-and-column-sums/) | Medium |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/amanmahto295/Leetcode295/tree/main/2125-number-of-laser-beams-in-a-bank/) | Medium |
 | [2221-find-triangular-sum-of-an-array](https://github.com/amanmahto295/Leetcode295/tree/main/2221-find-triangular-sum-of-an-array/) | Medium |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/amanmahto295/Leetcode295/tree/main/2442-count-number-of-distinct-integers-after-reverse-operations/) | Medium |
@@ -131,6 +132,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0807-max-increase-to-keep-city-skyline](https://github.com/amanmahto295/Leetcode295/tree/main/0807-max-increase-to-keep-city-skyline/) | Medium |
+| [1605-find-valid-matrix-given-row-and-column-sums](https://github.com/amanmahto295/Leetcode295/tree/main/1605-find-valid-matrix-given-row-and-column-sums/) | Medium |
 | [2895-minimum-processing-time](https://github.com/amanmahto295/Leetcode295/tree/main/2895-minimum-processing-time/) | Medium |
 | [2966-divide-array-into-arrays-with-max-difference](https://github.com/amanmahto295/Leetcode295/tree/main/2966-divide-array-into-arrays-with-max-difference/) | Medium |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/amanmahto295/Leetcode295/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
@@ -253,5 +255,10 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0054-spiral-matrix](https://github.com/amanmahto295/Leetcode295/tree/main/0054-spiral-matrix/) | Medium |
 | [0074-search-a-2d-matrix](https://github.com/amanmahto295/Leetcode295/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0807-max-increase-to-keep-city-skyline](https://github.com/amanmahto295/Leetcode295/tree/main/0807-max-increase-to-keep-city-skyline/) | Medium |
+| [1605-find-valid-matrix-given-row-and-column-sums](https://github.com/amanmahto295/Leetcode295/tree/main/1605-find-valid-matrix-given-row-and-column-sums/) | Medium |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/amanmahto295/Leetcode295/tree/main/2125-number-of-laser-beams-in-a-bank/) | Medium |
+## Flow Network
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1605-find-valid-matrix-given-row-and-column-sums](https://github.com/amanmahto295/Leetcode295/tree/main/1605-find-valid-matrix-given-row-and-column-sums/) | Medium |
 <!---LeetCode Topics End-->
