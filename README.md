@@ -15,6 +15,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/amanmahto295/Leetcode295/tree/main/0080-remove-duplicates-from-sorted-array-ii/) | Medium |
 | [0216-combination-sum-iii](https://github.com/amanmahto295/Leetcode295/tree/main/0216-combination-sum-iii/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/amanmahto295/Leetcode295/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
+| [0496-next-greater-element-i](https://github.com/amanmahto295/Leetcode295/tree/main/0496-next-greater-element-i/) | Easy |
 | [0807-max-increase-to-keep-city-skyline](https://github.com/amanmahto295/Leetcode295/tree/main/0807-max-increase-to-keep-city-skyline/) | Medium |
 | [0817-linked-list-components](https://github.com/amanmahto295/Leetcode295/tree/main/0817-linked-list-components/) | Medium |
 | [0912-sort-an-array](https://github.com/amanmahto295/Leetcode295/tree/main/0912-sort-an-array/) | Medium |
@@ -194,6 +195,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/amanmahto295/Leetcode295/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
+| [0496-next-greater-element-i](https://github.com/amanmahto295/Leetcode295/tree/main/0496-next-greater-element-i/) | Easy |
 | [0817-linked-list-components](https://github.com/amanmahto295/Leetcode295/tree/main/0817-linked-list-components/) | Medium |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/amanmahto295/Leetcode295/tree/main/2442-count-number-of-distinct-integers-after-reverse-operations/) | Medium |
 | [2799-count-complete-subarrays-in-an-array](https://github.com/amanmahto295/Leetcode295/tree/main/2799-count-complete-subarrays-in-an-array/) | Medium |
@@ -203,6 +205,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0155-min-stack](https://github.com/amanmahto295/Leetcode295/tree/main/0155-min-stack/) | Medium |
 | [0234-palindrome-linked-list](https://github.com/amanmahto295/Leetcode295/tree/main/0234-palindrome-linked-list/) | Easy |
+| [0496-next-greater-element-i](https://github.com/amanmahto295/Leetcode295/tree/main/0496-next-greater-element-i/) | Easy |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/amanmahto295/Leetcode295/tree/main/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/amanmahto295/Leetcode295/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Binary Search
@@ -281,4 +284,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0155-min-stack](https://github.com/amanmahto295/Leetcode295/tree/main/0155-min-stack/) | Medium |
+## Monotonic Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0496-next-greater-element-i](https://github.com/amanmahto295/Leetcode295/tree/main/0496-next-greater-element-i/) | Easy |
 <!---LeetCode Topics End-->
