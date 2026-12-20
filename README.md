@@ -21,6 +21,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0807-max-increase-to-keep-city-skyline](https://github.com/amanmahto295/Leetcode295/tree/main/0807-max-increase-to-keep-city-skyline/) | Medium |
 | [0817-linked-list-components](https://github.com/amanmahto295/Leetcode295/tree/main/0817-linked-list-components/) | Medium |
 | [0912-sort-an-array](https://github.com/amanmahto295/Leetcode295/tree/main/0912-sort-an-array/) | Medium |
+| [1004-max-consecutive-ones-iii](https://github.com/amanmahto295/Leetcode295/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/amanmahto295/Leetcode295/tree/main/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/amanmahto295/Leetcode295/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/amanmahto295/Leetcode295/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
@@ -220,6 +221,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0074-search-a-2d-matrix](https://github.com/amanmahto295/Leetcode295/tree/main/0074-search-a-2d-matrix/) | Medium |
+| [1004-max-consecutive-ones-iii](https://github.com/amanmahto295/Leetcode295/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/amanmahto295/Leetcode295/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 ## Tournament Sort
 | Problem Name | Difficulty |
@@ -228,6 +230,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1004-max-consecutive-ones-iii](https://github.com/amanmahto295/Leetcode295/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/amanmahto295/Leetcode295/tree/main/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/) | Medium |
 | [2799-count-complete-subarrays-in-an-array](https://github.com/amanmahto295/Leetcode295/tree/main/2799-count-complete-subarrays-in-an-array/) | Medium |
 | [3364-minimum-positive-sum-subarray](https://github.com/amanmahto295/Leetcode295/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
@@ -245,6 +248,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1004-max-consecutive-ones-iii](https://github.com/amanmahto295/Leetcode295/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/amanmahto295/Leetcode295/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [3364-minimum-positive-sum-subarray](https://github.com/amanmahto295/Leetcode295/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
 ## Dynamic Programming
