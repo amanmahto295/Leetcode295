@@ -107,6 +107,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0002-add-two-numbers](https://github.com/amanmahto295/Leetcode295/tree/main/0002-add-two-numbers/) | Medium |
 | [0007-reverse-integer](https://github.com/amanmahto295/Leetcode295/tree/main/0007-reverse-integer/) | Medium |
 | [0172-factorial-trailing-zeroes](https://github.com/amanmahto295/Leetcode295/tree/main/0172-factorial-trailing-zeroes/) | Medium |
+| [0319-bulb-switcher](https://github.com/amanmahto295/Leetcode295/tree/main/0319-bulb-switcher/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/amanmahto295/Leetcode295/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/amanmahto295/Leetcode295/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/amanmahto295/Leetcode295/tree/main/2125-number-of-laser-beams-in-a-bank/) | Medium |
@@ -304,4 +305,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0496-next-greater-element-i](https://github.com/amanmahto295/Leetcode295/tree/main/0496-next-greater-element-i/) | Easy |
 | [0503-next-greater-element-ii](https://github.com/amanmahto295/Leetcode295/tree/main/0503-next-greater-element-ii/) | Medium |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/amanmahto295/Leetcode295/tree/main/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
