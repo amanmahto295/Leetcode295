@@ -63,6 +63,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2785-sort-vowels-in-a-string](https://github.com/amanmahto295/Leetcode295/tree/main/2785-sort-vowels-in-a-string/) | Medium |
 | [2895-minimum-processing-time](https://github.com/amanmahto295/Leetcode295/tree/main/2895-minimum-processing-time/) | Medium |
 | [2966-divide-array-into-arrays-with-max-difference](https://github.com/amanmahto295/Leetcode295/tree/main/2966-divide-array-into-arrays-with-max-difference/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/amanmahto295/Leetcode295/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/amanmahto295/Leetcode295/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/amanmahto295/Leetcode295/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Heap (Priority Queue)
@@ -89,6 +90,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0912-sort-an-array](https://github.com/amanmahto295/Leetcode295/tree/main/0912-sort-an-array/) | Medium |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/amanmahto295/Leetcode295/tree/main/2442-count-number-of-distinct-integers-after-reverse-operations/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/amanmahto295/Leetcode295/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -99,6 +101,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/amanmahto295/Leetcode295/tree/main/2125-number-of-laser-beams-in-a-bank/) | Medium |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/amanmahto295/Leetcode295/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2785-sort-vowels-in-a-string](https://github.com/amanmahto295/Leetcode295/tree/main/2785-sort-vowels-in-a-string/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/amanmahto295/Leetcode295/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/amanmahto295/Leetcode295/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/amanmahto295/Leetcode295/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Math
@@ -148,6 +151,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1605-find-valid-matrix-given-row-and-column-sums](https://github.com/amanmahto295/Leetcode295/tree/main/1605-find-valid-matrix-given-row-and-column-sums/) | Medium |
 | [2895-minimum-processing-time](https://github.com/amanmahto295/Leetcode295/tree/main/2895-minimum-processing-time/) | Medium |
 | [2966-divide-array-into-arrays-with-max-difference](https://github.com/amanmahto295/Leetcode295/tree/main/2966-divide-array-into-arrays-with-max-difference/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/amanmahto295/Leetcode295/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/amanmahto295/Leetcode295/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/amanmahto295/Leetcode295/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Linked List
@@ -210,6 +214,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/amanmahto295/Leetcode295/tree/main/2442-count-number-of-distinct-integers-after-reverse-operations/) | Medium |
 | [2799-count-complete-subarrays-in-an-array](https://github.com/amanmahto295/Leetcode295/tree/main/2799-count-complete-subarrays-in-an-array/) | Medium |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/amanmahto295/Leetcode295/tree/main/3217-delete-nodes-from-linked-list-present-in-array/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/amanmahto295/Leetcode295/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
