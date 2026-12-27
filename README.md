@@ -8,6 +8,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0039-combination-sum](https://github.com/amanmahto295/Leetcode295/tree/main/0039-combination-sum/) | Medium |
 | [0040-combination-sum-ii](https://github.com/amanmahto295/Leetcode295/tree/main/0040-combination-sum-ii/) | Medium |
+| [0045-jump-game-ii](https://github.com/amanmahto295/Leetcode295/tree/main/0045-jump-game-ii/) | Medium |
 | [0046-permutations](https://github.com/amanmahto295/Leetcode295/tree/main/0046-permutations/) | Medium |
 | [0051-n-queens](https://github.com/amanmahto295/Leetcode295/tree/main/0051-n-queens/) | Hard |
 | [0054-spiral-matrix](https://github.com/amanmahto295/Leetcode295/tree/main/0054-spiral-matrix/) | Medium |
@@ -152,6 +153,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0045-jump-game-ii](https://github.com/amanmahto295/Leetcode295/tree/main/0045-jump-game-ii/) | Medium |
 | [0055-jump-game](https://github.com/amanmahto295/Leetcode295/tree/main/0055-jump-game/) | Medium |
 | [0807-max-increase-to-keep-city-skyline](https://github.com/amanmahto295/Leetcode295/tree/main/0807-max-increase-to-keep-city-skyline/) | Medium |
 | [1605-find-valid-matrix-given-row-and-column-sums](https://github.com/amanmahto295/Leetcode295/tree/main/1605-find-valid-matrix-given-row-and-column-sums/) | Medium |
@@ -270,6 +272,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0022-generate-parentheses](https://github.com/amanmahto295/Leetcode295/tree/main/0022-generate-parentheses/) | Medium |
+| [0045-jump-game-ii](https://github.com/amanmahto295/Leetcode295/tree/main/0045-jump-game-ii/) | Medium |
 | [0055-jump-game](https://github.com/amanmahto295/Leetcode295/tree/main/0055-jump-game/) | Medium |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/amanmahto295/Leetcode295/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/amanmahto295/Leetcode295/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
