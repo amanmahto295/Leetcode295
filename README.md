@@ -24,6 +24,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0817-linked-list-components](https://github.com/amanmahto295/Leetcode295/tree/main/0817-linked-list-components/) | Medium |
 | [0912-sort-an-array](https://github.com/amanmahto295/Leetcode295/tree/main/0912-sort-an-array/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/amanmahto295/Leetcode295/tree/main/1004-max-consecutive-ones-iii/) | Medium |
+| [1248-count-number-of-nice-subarrays](https://github.com/amanmahto295/Leetcode295/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/amanmahto295/Leetcode295/tree/main/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/amanmahto295/Leetcode295/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/amanmahto295/Leetcode295/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
@@ -117,6 +118,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0172-factorial-trailing-zeroes](https://github.com/amanmahto295/Leetcode295/tree/main/0172-factorial-trailing-zeroes/) | Medium |
 | [0319-bulb-switcher](https://github.com/amanmahto295/Leetcode295/tree/main/0319-bulb-switcher/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/amanmahto295/Leetcode295/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
+| [1248-count-number-of-nice-subarrays](https://github.com/amanmahto295/Leetcode295/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/amanmahto295/Leetcode295/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/amanmahto295/Leetcode295/tree/main/2125-number-of-laser-beams-in-a-bank/) | Medium |
 | [2221-find-triangular-sum-of-an-array](https://github.com/amanmahto295/Leetcode295/tree/main/2221-find-triangular-sum-of-an-array/) | Medium |
@@ -222,6 +224,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0017-letter-combinations-of-a-phone-number](https://github.com/amanmahto295/Leetcode295/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [0496-next-greater-element-i](https://github.com/amanmahto295/Leetcode295/tree/main/0496-next-greater-element-i/) | Easy |
 | [0817-linked-list-components](https://github.com/amanmahto295/Leetcode295/tree/main/0817-linked-list-components/) | Medium |
+| [1248-count-number-of-nice-subarrays](https://github.com/amanmahto295/Leetcode295/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/amanmahto295/Leetcode295/tree/main/2442-count-number-of-distinct-integers-after-reverse-operations/) | Medium |
 | [2799-count-complete-subarrays-in-an-array](https://github.com/amanmahto295/Leetcode295/tree/main/2799-count-complete-subarrays-in-an-array/) | Medium |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/amanmahto295/Leetcode295/tree/main/3217-delete-nodes-from-linked-list-present-in-array/) | Medium |
@@ -252,6 +255,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1004-max-consecutive-ones-iii](https://github.com/amanmahto295/Leetcode295/tree/main/1004-max-consecutive-ones-iii/) | Medium |
+| [1248-count-number-of-nice-subarrays](https://github.com/amanmahto295/Leetcode295/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/amanmahto295/Leetcode295/tree/main/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/) | Medium |
 | [2799-count-complete-subarrays-in-an-array](https://github.com/amanmahto295/Leetcode295/tree/main/2799-count-complete-subarrays-in-an-array/) | Medium |
 | [3364-minimum-positive-sum-subarray](https://github.com/amanmahto295/Leetcode295/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
@@ -270,6 +274,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1004-max-consecutive-ones-iii](https://github.com/amanmahto295/Leetcode295/tree/main/1004-max-consecutive-ones-iii/) | Medium |
+| [1248-count-number-of-nice-subarrays](https://github.com/amanmahto295/Leetcode295/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/amanmahto295/Leetcode295/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [3364-minimum-positive-sum-subarray](https://github.com/amanmahto295/Leetcode295/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/amanmahto295/Leetcode295/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
